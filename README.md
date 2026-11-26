@@ -30,7 +30,9 @@ El programa lee dos archivos de entrada:
 Usar la habilidad correcta en el minijuego otorga un multiplicador x1.5 al puntaje.
 
 ## Estructura del proyecto
+## Estructura del proyecto
 
+```
 Taller03/
 ├── src/
 │   └── taller03/
@@ -55,3 +57,4 @@ Taller03/
 │       └── EntradaHistorial.java
 ├── Monstruos.txt
 └── Registros.txt
+```
